@@ -1,8 +1,18 @@
 {
   "game": "hi3",
-  "total": 7,
-  "last_updated": "2026-11-30 04:27:11 WIB",
+  "total": 8,
+  "last_updated": "2026-11-30 09:55:58 WIB",
   "codes": [
+    {
+      "game": "hi3",
+      "game_title": "Honkai Impact 3rd",
+      "code": "L3SRL2HW5K",
+      "server": "Global (NA/EU)",
+      "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
+      "discovery_date": "Nov 29, 26",
+      "expiry_date": "limited",
+      "status": "active"
+    },
     {
       "game": "hi3",
       "game_title": "Honkai Impact 3rd",

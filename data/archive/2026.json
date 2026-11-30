@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 72,
-  "last_updated": "2026-11-30 04:27:11 WIB",
+  "total_recorded": 73,
+  "last_updated": "2026-11-30 09:55:58 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -721,6 +721,16 @@
       "rewards": "Polychrome x50",
       "discovery_date": "",
       "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "hi3",
+      "game_title": "Honkai Impact 3rd",
+      "code": "L3SRL2HW5K",
+      "server": "Global (NA/EU)",
+      "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
+      "discovery_date": "Nov 29, 26",
+      "expiry_date": "limited",
       "status": "active"
     }
   ]
