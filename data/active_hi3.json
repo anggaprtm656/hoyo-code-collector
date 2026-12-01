@@ -1,7 +1,7 @@
 {
   "game": "hi3",
-  "total": 8,
-  "last_updated": "2026-11-30 20:26:06 WIB",
+  "total": 7,
+  "last_updated": "2026-12-01 11:12:22 WIB",
   "codes": [
     {
       "game": "hi3",
@@ -20,16 +20,6 @@
       "server": "Global (NA/EU)",
       "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
       "discovery_date": "Nov 11, 26",
-      "expiry_date": "limited",
-      "status": "active"
-    },
-    {
-      "game": "hi3",
-      "game_title": "Honkai Impact 3rd",
-      "code": "QPAS261QC8",
-      "server": "Global (NA/EU)",
-      "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
-      "discovery_date": "Oct 31, 26",
       "expiry_date": "limited",
       "status": "active"
     },
