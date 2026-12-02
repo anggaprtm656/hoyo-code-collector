@@ -1,6 +1,6 @@
 {
-  "total_active": 44,
-  "last_updated": "2026-12-02 05:34:02 WIB",
+  "total_active": 43,
+  "last_updated": "2026-12-03 00:50:27 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -285,6 +285,26 @@
     {
       "game": "zzz",
       "game_title": "Zenless Zone Zero",
+      "code": "AGENTVRELEASE34",
+      "server": "Global",
+      "rewards": "Polychrome x30",
+      "discovery_date": "",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "zzz",
+      "game_title": "Zenless Zone Zero",
+      "code": "3BRINGER1202",
+      "server": "Global",
+      "rewards": "Polychrome x120",
+      "discovery_date": "",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "zzz",
+      "game_title": "Zenless Zone Zero",
       "code": "INKSHIFT34",
       "server": "Global",
       "rewards": "Polychrome x20, Denny x2,222",
@@ -328,36 +348,6 @@
       "code": "ZZZHSRCOLLAB",
       "server": "Global",
       "rewards": "Polychrome x50",
-      "discovery_date": "",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "zzz",
-      "game_title": "Zenless Zone Zero",
-      "code": "INKSHIFT33",
-      "server": "Global",
-      "rewards": "Polychrome x20, Denny x2,222",
-      "discovery_date": "",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "zzz",
-      "game_title": "Zenless Zone Zero",
-      "code": "LEVELUP33",
-      "server": "Global",
-      "rewards": "Polychrome x20, Denny x2,222",
-      "discovery_date": "",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "zzz",
-      "game_title": "Zenless Zone Zero",
-      "code": "HOLLOWRUN33",
-      "server": "Global",
-      "rewards": "Polychrome x20, Denny x2,222",
       "discovery_date": "",
       "expiry_date": "unknown",
       "status": "active"

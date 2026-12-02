@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 73,
-  "last_updated": "2026-12-02 05:34:02 WIB",
+  "total_recorded": 75,
+  "last_updated": "2026-12-03 00:50:27 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -731,6 +731,26 @@
       "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
       "discovery_date": "Nov 29, 26",
       "expiry_date": "limited",
+      "status": "active"
+    },
+    {
+      "game": "zzz",
+      "game_title": "Zenless Zone Zero",
+      "code": "AGENTVRELEASE34",
+      "server": "Global",
+      "rewards": "Polychrome x30",
+      "discovery_date": "",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "zzz",
+      "game_title": "Zenless Zone Zero",
+      "code": "3BRINGER1202",
+      "server": "Global",
+      "rewards": "Polychrome x120",
+      "discovery_date": "",
+      "expiry_date": "unknown",
       "status": "active"
     }
   ]
