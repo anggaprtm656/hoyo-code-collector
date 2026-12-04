@@ -1,24 +1,14 @@
 {
   "game": "zzz",
-  "total": 8,
-  "last_updated": "2026-12-04 16:59:05 WIB",
+  "total": 7,
+  "last_updated": "2026-12-05 01:59:45 WIB",
   "codes": [
     {
       "game": "zzz",
       "game_title": "Zenless Zone Zero",
-      "code": "AGENTVRELEASE34",
+      "code": "RETURN2ZZZ",
       "server": "Global",
-      "rewards": "Polychrome x30",
-      "discovery_date": "",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "zzz",
-      "game_title": "Zenless Zone Zero",
-      "code": "3BRINGER1202",
-      "server": "Global",
-      "rewards": "Polychrome x120",
+      "rewards": "Polychrome x60, Denny x6,666",
       "discovery_date": "",
       "expiry_date": "unknown",
       "status": "active"

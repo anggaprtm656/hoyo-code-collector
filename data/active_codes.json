@@ -1,7 +1,57 @@
 {
-  "total_active": 43,
-  "last_updated": "2026-12-04 16:59:05 WIB",
+  "total_active": 45,
+  "last_updated": "2026-12-05 01:59:45 WIB",
   "codes": [
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "BDDXLL2RKD9S",
+      "server": "Global",
+      "rewards": "Primogem x60, Adventurer's Experience x5",
+      "discovery_date": "2026-12-04",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "THEWORLDSHELOVES",
+      "server": "Global",
+      "rewards": "Primogem x100, Mystic Enhancement Ore x10",
+      "discovery_date": "2026-12-04",
+      "expiry_date": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "CRYOARCHONAFS",
+      "server": "Global",
+      "rewards": "Primogem x100, Hero's Wit x5",
+      "discovery_date": "2026-12-04",
+      "expiry_date": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "THEHEADMAID",
+      "server": "Global",
+      "rewards": "Primogem x100, Mora x50000",
+      "discovery_date": "2026-12-04",
+      "expiry_date": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "AZHGG7H2ZQZS",
+      "server": "Global",
+      "rewards": "Mora x10000, Adventurer's Experience x10, Fine Enhancement Ore x5, Stir-Fried Fish Noodles x5, Jueyun Chili Chicken x5",
+      "discovery_date": "2026-11-25",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
     {
       "game": "genshin",
       "game_title": "Genshin Impact",
@@ -15,30 +65,10 @@
     {
       "game": "genshin",
       "game_title": "Genshin Impact",
-      "code": "ArchonsAnswers",
-      "server": "Global",
-      "rewards": "Primogem x40, Hero's Wit x3, Mora x30,000",
-      "discovery_date": "2026-11-15",
-      "expiry_date": "2026-11-26",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
       "code": "QYJWFB784MFL",
       "server": "Global",
       "rewards": "Primogem x60, Adventurer's Experience x5",
       "discovery_date": "2026-11-08",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
-      "code": "MIJIQ23V2437",
-      "server": "Global",
-      "rewards": "Mora x10000, Adventurer's Experience x10, Fine Enhancement Ore x5, Stir-Fried Fish Noodles x5, Jueyun Chili Chicken x5",
-      "discovery_date": "2026-11-04",
       "expiry_date": "unknown",
       "status": "active"
     },
@@ -285,19 +315,9 @@
     {
       "game": "zzz",
       "game_title": "Zenless Zone Zero",
-      "code": "AGENTVRELEASE34",
+      "code": "RETURN2ZZZ",
       "server": "Global",
-      "rewards": "Polychrome x30",
-      "discovery_date": "",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "zzz",
-      "game_title": "Zenless Zone Zero",
-      "code": "3BRINGER1202",
-      "server": "Global",
-      "rewards": "Polychrome x120",
+      "rewards": "Polychrome x60, Denny x6,666",
       "discovery_date": "",
       "expiry_date": "unknown",
       "status": "active"
