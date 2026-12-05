@@ -6,12 +6,14 @@ Mengumpulkan kode redeem aktif & arsip per tahun untuk:
 - Honkai: Star Rail
 - Zenless Zone Zero
 - Honkai Impact 3rd
+- Petit Planet
 """
 
 import os
 import sys
 import json
 import re
+import html
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
@@ -36,8 +38,34 @@ def fetch_wikitext(domain, page):
         data = json.loads(resp.read().decode('utf-8'))
         return data.get('parse', {}).get('wikitext', {}).get('*', '')
 
+def fetch_html(url):
+    req = urllib.request.Request(url, headers={
+        **HEADERS,
+        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    })
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return resp.read().decode('utf-8', errors='replace')
+
 def clean_wikitext_comments(text):
     return re.sub(r'<!--.*?-->', '', text, flags=re.DOTALL)
+
+def _clean_html_text(fragment):
+    text = re.sub(r'<[^>]+>', ' ', fragment)
+    return re.sub(r'\s+', ' ', html.unescape(text)).strip()
+
+def _parse_human_date(text):
+    for pattern, fmt in [
+        (r'\b([A-Za-z]+\s+\d{1,2},\s+202\d)\b', '%B %d, %Y'),
+        (r'\b(\d{1,2}\s+[A-Za-z]+\s+202\d)\b', '%d %B %Y'),
+        (r'\b([A-Za-z]{3}\s+\d{1,2},\s+202\d)\b', '%b %d, %Y'),
+    ]:
+        m = re.search(pattern, text)
+        if m:
+            try:
+                return datetime.strptime(m.group(1), fmt).strftime('%Y-%m-%d')
+            except ValueError:
+                pass
+    return ''
 
 # ============================================================================
 # PARSER GENSHIN IMPACT
@@ -193,6 +221,99 @@ def parse_hi3():
     return results
 
 # ============================================================================
+# PARSER PETIT PLANET
+# ============================================================================
+def _parse_petit_planet_wiki():
+    page_html = fetch_html('https://petitplanetwiki.net/codes/')
+    board_match = re.search(r'id="active"[^>]*>.*?<ul class="code-board[^>]*>(.*?)</ul>', page_html, re.DOTALL)
+    section = board_match.group(1) if board_match else page_html
+    tickets = re.findall(r'<li class="code-ticket"[^>]*>(.*?)</li>', section, re.DOTALL)
+
+    results = []
+    seen = set()
+    for ticket in tickets:
+        code_match = re.search(r'<code class="code-ticket__code"[^>]*>(.*?)</code>', ticket, re.DOTALL)
+        if not code_match:
+            continue
+        code = _clean_html_text(code_match.group(1))
+        if not re.match(r'^[A-Za-z0-9]+$', code) or code.upper() in seen:
+            continue
+        seen.add(code.upper())
+
+        reward_match = re.search(r'<p class="code-ticket__reward"[^>]*>(.*?)</p>', ticket, re.DOTALL)
+        rewards = _clean_html_text(reward_match.group(1)) if reward_match else ''
+        rewards = rewards.replace('×', 'x')
+
+        meta = {}
+        for dt, dd in re.findall(r'<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>', ticket, re.DOTALL):
+            meta[_clean_html_text(dt).lower()] = _clean_html_text(dd)
+
+        valid_until = meta.get('valid until', '')
+        if not valid_until or 'not stated' in valid_until.lower():
+            expiry = 'unknown'
+        else:
+            expiry = _parse_human_date(valid_until) or valid_until
+
+        source = meta.get('source', '')
+        discovery = _parse_human_date(source)
+
+        results.append({
+            "game": "petitplanet",
+            "game_title": "Petit Planet",
+            "code": code,
+            "server": "Global",
+            "rewards": rewards,
+            "discovery_date": discovery,
+            "expiry_date": expiry,
+            "status": "active"
+        })
+    return results
+
+def _parse_petit_planet_db():
+    page_html = fetch_html('https://petitplanetdb.wiki/codes')
+    rows = re.findall(r'<tr data-code-row="([A-Za-z0-9]+)"[^>]*>(.*?)</tr>', page_html, re.DOTALL)
+
+    results = []
+    seen = set()
+    for code, row in rows:
+        if code.upper() in seen:
+            continue
+        seen.add(code.upper())
+
+        cells = {
+            k.lower(): _clean_html_text(v)
+            for k, v in re.findall(r'<td[^>]*data-label="([^"]+)"[^>]*>(.*?)</td>', row, re.DOTALL)
+        }
+        if 'expired' in cells.get('code', '').lower():
+            continue
+
+        rewards = re.sub(r'\s*\([^)]*\)\s*$', '', cells.get('reward', '')).replace('×', 'x').strip()
+        expires_raw = cells.get('expires', '')
+        expiry = _parse_human_date(expires_raw) or (expires_raw if expires_raw else 'unknown')
+
+        results.append({
+            "game": "petitplanet",
+            "game_title": "Petit Planet",
+            "code": code,
+            "server": "Global",
+            "rewards": rewards,
+            "discovery_date": "",
+            "expiry_date": expiry,
+            "status": "active"
+        })
+    return results
+
+def parse_petit_planet():
+    print("🔍 Mengambil kode Petit Planet...")
+    try:
+        results = _parse_petit_planet_wiki()
+        if results:
+            return results
+    except Exception as e:
+        print(f"⚠️ Fallback Petit Planet DB (wiki error: {e})")
+    return _parse_petit_planet_db()
+
+# ============================================================================
 # MAIN AGGREGATOR & ARCHIVER PER TAHUN
 # ============================================================================
 def main():
@@ -208,8 +329,8 @@ def main():
     
     all_active = []
     
-    # 1. Scraping 4 Games
-    for parse_func in [parse_genshin, parse_star_rail, parse_zzz, parse_hi3]:
+    # 1. Scraping 5 Games
+    for parse_func in [parse_genshin, parse_star_rail, parse_zzz, parse_hi3, parse_petit_planet]:
         try:
             codes = parse_func()
             all_active.extend(codes)
@@ -221,10 +342,12 @@ def main():
         "genshin": "GENSHIN IMPACT",
         "hsr": "HONKAI: STAR RAIL",
         "zzz": "ZENLESS ZONE ZERO",
-        "hi3": "HONKAI IMPACT 3RD"
+        "hi3": "HONKAI IMPACT 3RD",
+        "petitplanet": "PETIT PLANET"
     }
+    GAMES = list(GAME_TITLES.keys())
 
-    for g in ["genshin", "hsr", "zzz", "hi3"]:
+    for g in GAMES:
         g_codes = [c for c in all_active if c["game"] == g]
         # JSON format
         with open(os.path.join(data_dir, f"active_{g}.json"), "w", encoding="utf-8") as f:
@@ -251,7 +374,7 @@ def main():
         }, f, ensure_ascii=False, indent=2)
 
     with open(os.path.join(code_dir, "all.txt"), "w", encoding="utf-8") as f:
-        for idx, g in enumerate(["genshin", "hsr", "zzz", "hi3"]):
+        for idx, g in enumerate(GAMES):
             g_codes = [c for c in all_active if c["game"] == g]
             if idx > 0:
                 f.write("\n")
@@ -297,6 +420,7 @@ def main():
     print(f"   • code/hsr.txt")
     print(f"   • code/zzz.txt")
     print(f"   • code/hi3.txt")
+    print(f"   • code/petitplanet.txt")
     print(f"   • code/all.txt")
     print("="*50)
 
