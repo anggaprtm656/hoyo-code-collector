@@ -1,7 +1,17 @@
 {
-  "total_active": 45,
-  "last_updated": "2026-12-05 01:59:45 WIB",
+  "total_active": 46,
+  "last_updated": "2026-12-05 08:45:11 WIB",
   "codes": [
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "ANASTASYA",
+      "server": "Global",
+      "rewards": "Mora x20000, Hero's Wit x2, Mystic Enhancement Ore x2",
+      "discovery_date": "2026-12-04",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
     {
       "game": "genshin",
       "game_title": "Genshin Impact",

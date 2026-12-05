@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 81,
-  "last_updated": "2026-12-05 01:59:45 WIB",
+  "total_recorded": 82,
+  "last_updated": "2026-12-05 08:45:11 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -810,6 +810,16 @@
       "server": "Global",
       "rewards": "Polychrome x60, Denny x6,666",
       "discovery_date": "",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "ANASTASYA",
+      "server": "Global",
+      "rewards": "Mora x20000, Hero's Wit x2, Mystic Enhancement Ore x2",
+      "discovery_date": "2026-12-04",
       "expiry_date": "unknown",
       "status": "active"
     }
