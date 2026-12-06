@@ -1,6 +1,6 @@
 {
   "total_active": 57,
-  "last_updated": "2026-12-06 15:48:55 WIB",
+  "last_updated": "2026-12-07 00:49:43 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -467,7 +467,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204MIRALA",
       "server": "Global",
-      "rewards": "Dough x100, Broken Wood x10",
+      "rewards": "x100 Dough x10 Broken Wood",
       "discovery_date": "2026-12-05",
       "expiry_date": "2027-02-24",
       "status": "active"
@@ -477,7 +477,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204WINX",
       "server": "Global",
-      "rewards": "Dough x100, Raw Timber x10",
+      "rewards": "x100 Dough x10 Raw Timber",
       "discovery_date": "2026-12-05",
       "expiry_date": "2027-02-24",
       "status": "active"
@@ -487,7 +487,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204LOOPY",
       "server": "Global",
-      "rewards": "Dough x100, Iron Ore x10",
+      "rewards": "x100 Dough x10 Iron Ore",
       "discovery_date": "2026-12-04",
       "expiry_date": "unknown",
       "status": "active"
@@ -497,7 +497,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204LIFESIM",
       "server": "Global",
-      "rewards": "Dough x100, Broken Wood x10, Stone x8",
+      "rewards": "x100 Dough x10 Broken Wood x8 Stone",
       "discovery_date": "2026-12-04",
       "expiry_date": "unknown",
       "status": "active"
@@ -507,7 +507,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204COZY",
       "server": "Global",
-      "rewards": "Lucasprout x60",
+      "rewards": "x60 Lucasprout",
       "discovery_date": "2026-12-04",
       "expiry_date": "unknown",
       "status": "active"
@@ -517,7 +517,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204CHIITAN",
       "server": "Global",
-      "rewards": "Gift contents not announced",
+      "rewards": "x2 Quartz x100 Dough",
       "discovery_date": "2026-12-04",
       "expiry_date": "unknown",
       "status": "active"
@@ -527,7 +527,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204MUFFIN",
       "server": "Global",
-      "rewards": "Gift contents not announced",
+      "rewards": "x100 Dough x10 Broken Wood",
       "discovery_date": "2026-12-04",
       "expiry_date": "2027-02-24",
       "status": "active"
@@ -537,7 +537,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204SMURFS",
       "server": "Global",
-      "rewards": "Exclusive rewards",
+      "rewards": "x100 Dough x10 Flamewood",
       "discovery_date": "2026-12-04",
       "expiry_date": "2027-02-24",
       "status": "active"
@@ -547,7 +547,7 @@
       "game_title": "Petit Planet",
       "code": "EB6BZW2FK4YV",
       "server": "Global",
-      "rewards": "Sea Whistle x1, Lucasprouts x60",
+      "rewards": "x1 Sea Whistle x60 Lucasprouts",
       "discovery_date": "2026-12-03",
       "expiry_date": "2027-02-24",
       "status": "active"
@@ -557,7 +557,7 @@
       "game_title": "Petit Planet",
       "code": "PTPL1204",
       "server": "Global",
-      "rewards": "10 Curio Sea Whistles",
+      "rewards": "x10 Curio Sea Whistles",
       "discovery_date": "2026-11-01",
       "expiry_date": "2027-01-03",
       "status": "active"
@@ -567,7 +567,7 @@
       "game_title": "Petit Planet",
       "code": "CUPTPL1204",
       "server": "Global",
-      "rewards": "Quartz x1, Stone x10, Dough x100",
+      "rewards": "x1 Quartz x10 Stone x100 Dough",
       "discovery_date": "2026-11-28",
       "expiry_date": "2027-02-24",
       "status": "active"
