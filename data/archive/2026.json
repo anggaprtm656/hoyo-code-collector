@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 93,
-  "last_updated": "2026-12-07 00:49:43 WIB",
+  "total_recorded": 94,
+  "last_updated": "2026-12-07 07:08:43 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -931,6 +931,16 @@
       "rewards": "Quartz x1, Stone x10, Dough x100",
       "discovery_date": "2026-11-28",
       "expiry_date": "2027-02-24",
+      "status": "active"
+    },
+    {
+      "game": "zzz",
+      "game_title": "Zenless Zone Zero",
+      "code": "sunbringercombat34",
+      "server": "Global",
+      "rewards": "Polychrome x50",
+      "discovery_date": "",
+      "expiry_date": "unknown",
       "status": "active"
     }
   ]
