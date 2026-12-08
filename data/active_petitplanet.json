@@ -1,8 +1,38 @@
 {
   "game": "petitplanet",
-  "total": 11,
-  "last_updated": "2026-12-08 14:38:33 WIB",
+  "total": 14,
+  "last_updated": "2026-12-09 02:45:22 WIB",
   "codes": [
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPL1204LIFE3",
+      "server": "Global",
+      "rewards": "x3 Quartz",
+      "discovery_date": "2026-12-08",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPL1204GA",
+      "server": "Global",
+      "rewards": "x100 Dough x10 Broken Wood x8 Stone",
+      "discovery_date": "2026-12-08",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPL1204PLANET",
+      "server": "Global",
+      "rewards": "x100 Dough x10 Broken Seashell",
+      "discovery_date": "2026-12-08",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
     {
       "game": "petitplanet",
       "game_title": "Petit Planet",

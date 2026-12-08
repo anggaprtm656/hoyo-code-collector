@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 95,
-  "last_updated": "2026-12-08 14:38:33 WIB",
+  "total_recorded": 99,
+  "last_updated": "2026-12-09 02:45:22 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -951,6 +951,46 @@
       "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
       "discovery_date": "Dec 7, 26",
       "expiry_date": "limited",
+      "status": "active"
+    },
+    {
+      "game": "hi3",
+      "game_title": "Honkai Impact 3rd",
+      "code": "SEEYOU2027",
+      "server": "Global (NA/EU)",
+      "rewards": "Crystals x60",
+      "discovery_date": "Dec 7, 26",
+      "expiry_date": "limited",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPL1204LIFE3",
+      "server": "Global",
+      "rewards": "x3 Quartz",
+      "discovery_date": "2026-12-08",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPL1204GA",
+      "server": "Global",
+      "rewards": "x100 Dough x10 Broken Wood x8 Stone",
+      "discovery_date": "2026-12-08",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPL1204PLANET",
+      "server": "Global",
+      "rewards": "x100 Dough x10 Broken Seashell",
+      "discovery_date": "2026-12-08",
+      "expiry_date": "unknown",
       "status": "active"
     }
   ]

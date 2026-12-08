@@ -1,8 +1,18 @@
 {
   "game": "hi3",
-  "total": 8,
-  "last_updated": "2026-12-08 14:38:33 WIB",
+  "total": 9,
+  "last_updated": "2026-12-09 02:45:22 WIB",
   "codes": [
+    {
+      "game": "hi3",
+      "game_title": "Honkai Impact 3rd",
+      "code": "SEEYOU2027",
+      "server": "Global (NA/EU)",
+      "rewards": "Crystals x60",
+      "discovery_date": "Dec 7, 26",
+      "expiry_date": "limited",
+      "status": "active"
+    },
     {
       "game": "hi3",
       "game_title": "Honkai Impact 3rd",
