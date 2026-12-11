@@ -1,8 +1,18 @@
 {
   "game": "petitplanet",
-  "total": 14,
-  "last_updated": "2026-12-11 08:29:16 WIB",
+  "total": 15,
+  "last_updated": "2026-12-12 00:06:56 WIB",
   "codes": [
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "8BPTGJZNWM8Z",
+      "server": "Global",
+      "rewards": "x50 Dough",
+      "discovery_date": "2026-12-11",
+      "expiry_date": "2026-12-17",
+      "status": "active"
+    },
     {
       "game": "petitplanet",
       "game_title": "Petit Planet",
