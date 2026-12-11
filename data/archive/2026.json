@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 99,
-  "last_updated": "2026-12-10 14:54:02 WIB",
+  "total_recorded": 101,
+  "last_updated": "2026-12-11 08:29:16 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -990,6 +990,26 @@
       "server": "Global",
       "rewards": "x100 Dough x10 Broken Seashell",
       "discovery_date": "2026-12-08",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "GS73XIABBB",
+      "server": "Global",
+      "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
+      "discovery_date": "2026-12-09",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "GS73XOQOTQ",
+      "server": "Global",
+      "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
+      "discovery_date": "2026-12-09",
       "expiry_date": "unknown",
       "status": "active"
     }
