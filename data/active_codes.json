@@ -1,6 +1,6 @@
 {
-  "total_active": 66,
-  "last_updated": "2026-12-12 00:06:56 WIB",
+  "total_active": 67,
+  "last_updated": "2026-12-12 15:43:18 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -16,6 +16,16 @@
       "game": "genshin",
       "game_title": "Genshin Impact",
       "code": "GS73XOQOTQ",
+      "server": "Global",
+      "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
+      "discovery_date": "2026-12-09",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "GS73XANLRT",
       "server": "Global",
       "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
       "discovery_date": "2026-12-09",
@@ -455,16 +465,6 @@
     {
       "game": "hi3",
       "game_title": "Honkai Impact 3rd",
-      "code": "ZBL0W0QI8T",
-      "server": "Global (NA/EU)",
-      "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
-      "discovery_date": "Nov 11, 26",
-      "expiry_date": "limited",
-      "status": "active"
-    },
-    {
-      "game": "hi3",
-      "game_title": "Honkai Impact 3rd",
       "code": "SPECIALTREATS",
       "server": "Global (NA/EU)",
       "rewards": "Crystals x150",
@@ -510,6 +510,16 @@
       "rewards": "Stamina Potion x1",
       "discovery_date": "Oct 22, 26",
       "expiry_date": "limited",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPLCOZYGIFT",
+      "server": "Global",
+      "rewards": "x5 Curio Sea Whistle",
+      "discovery_date": "2026-12-11",
+      "expiry_date": "2027-01-05",
       "status": "active"
     },
     {

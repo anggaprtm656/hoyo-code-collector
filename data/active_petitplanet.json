@@ -1,8 +1,18 @@
 {
   "game": "petitplanet",
-  "total": 15,
-  "last_updated": "2026-12-12 00:06:56 WIB",
+  "total": 16,
+  "last_updated": "2026-12-12 15:43:18 WIB",
   "codes": [
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPLCOZYGIFT",
+      "server": "Global",
+      "rewards": "x5 Curio Sea Whistle",
+      "discovery_date": "2026-12-11",
+      "expiry_date": "2027-01-05",
+      "status": "active"
+    },
     {
       "game": "petitplanet",
       "game_title": "Petit Planet",

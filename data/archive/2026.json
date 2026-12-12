@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 102,
-  "last_updated": "2026-12-12 00:06:56 WIB",
+  "total_recorded": 104,
+  "last_updated": "2026-12-12 15:43:18 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -1021,6 +1021,26 @@
       "rewards": "x50 Dough",
       "discovery_date": "2026-12-11",
       "expiry_date": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "GS73XANLRT",
+      "server": "Global",
+      "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
+      "discovery_date": "2026-12-09",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "PTPLCOZYGIFT",
+      "server": "Global",
+      "rewards": "x5 Curio Sea Whistle",
+      "discovery_date": "2026-12-11",
+      "expiry_date": "2027-01-05",
       "status": "active"
     }
   ]
