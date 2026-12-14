@@ -1,6 +1,6 @@
 {
-  "total_active": 67,
-  "last_updated": "2026-12-13 20:51:04 WIB",
+  "total_active": 68,
+  "last_updated": "2026-12-14 11:59:33 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -26,6 +26,16 @@
       "game": "genshin",
       "game_title": "Genshin Impact",
       "code": "GS73XANLRT",
+      "server": "Global",
+      "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
+      "discovery_date": "2026-12-09",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "GS73XANALH",
       "server": "Global",
       "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
       "discovery_date": "2026-12-09",

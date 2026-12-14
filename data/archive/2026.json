@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 104,
-  "last_updated": "2026-12-13 20:51:04 WIB",
+  "total_recorded": 105,
+  "last_updated": "2026-12-14 11:59:33 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -1041,6 +1041,16 @@
       "rewards": "x5 Curio Sea Whistle",
       "discovery_date": "2026-12-11",
       "expiry_date": "2027-01-05",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "GS73XANALH",
+      "server": "Global",
+      "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
+      "discovery_date": "2026-12-09",
+      "expiry_date": "unknown",
       "status": "active"
     }
   ]
