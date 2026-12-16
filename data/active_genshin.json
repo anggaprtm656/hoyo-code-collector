@@ -1,8 +1,28 @@
 {
   "game": "genshin",
-  "total": 16,
-  "last_updated": "2026-12-16 14:41:36 WIB",
+  "total": 18,
+  "last_updated": "2026-12-17 01:22:28 WIB",
   "codes": [
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "TsaritsasCallToArms",
+      "server": "Global",
+      "rewards": "Primogem x40, Mora x20000, Hero's Wit x3",
+      "discovery_date": "2026-12-16",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "AmongSnezhnaya",
+      "server": "Global",
+      "rewards": "Mora x20000, Hero's Wit x3, Rimecurrant Ice Cream, Mint Jelly",
+      "discovery_date": "2026-12-16",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
     {
       "game": "genshin",
       "game_title": "Genshin Impact",
