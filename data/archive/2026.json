@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 107,
-  "last_updated": "2026-12-17 01:22:28 WIB",
+  "total_recorded": 108,
+  "last_updated": "2026-12-17 07:36:09 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -1070,6 +1070,16 @@
       "server": "Global",
       "rewards": "Mora x20000, Hero's Wit x3, Rimecurrant Ice Cream, Mint Jelly",
       "discovery_date": "2026-12-16",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "GS73XDGELU",
+      "server": "Global",
+      "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
+      "discovery_date": "2026-12-09",
       "expiry_date": "unknown",
       "status": "active"
     }
