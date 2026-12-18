@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 108,
-  "last_updated": "2026-12-18 20:50:08 WIB",
+  "total_recorded": 109,
+  "last_updated": "2026-12-19 01:50:32 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -1081,6 +1081,16 @@
       "rewards": "Mora x30000, Hero's Wit x3, Mystic Enhancement Ore x5",
       "discovery_date": "2026-12-09",
       "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "9T7BHKY6WLQD",
+      "server": "Global",
+      "rewards": "x50 Dough",
+      "discovery_date": "2026-12-18",
+      "expiry_date": "2026-12-24",
       "status": "active"
     }
   ]

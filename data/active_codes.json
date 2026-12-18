@@ -1,6 +1,6 @@
 {
-  "total_active": 70,
-  "last_updated": "2026-12-18 20:50:08 WIB",
+  "total_active": 71,
+  "last_updated": "2026-12-19 01:50:32 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -550,6 +550,16 @@
       "rewards": "Stamina Potion x1",
       "discovery_date": "Oct 22, 26",
       "expiry_date": "limited",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "9T7BHKY6WLQD",
+      "server": "Global",
+      "rewards": "x50 Dough",
+      "discovery_date": "2026-12-18",
+      "expiry_date": "2026-12-24",
       "status": "active"
     },
     {
