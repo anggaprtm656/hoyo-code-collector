@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 109,
-  "last_updated": "2026-12-19 05:43:08 WIB",
+  "total_recorded": 110,
+  "last_updated": "2026-12-19 08:41:05 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -1091,6 +1091,16 @@
       "rewards": "x50 Dough",
       "discovery_date": "2026-12-18",
       "expiry_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "ULBBS93Q1I7R",
+      "server": "Global",
+      "rewards": "Mora x10000, Adventurer's Experience x10, Fine Enhancement Ore x5, Stir-Fried Fish Noodles x5, Jueyun Chili Chicken x5",
+      "discovery_date": "2026-12-18",
+      "expiry_date": "unknown",
       "status": "active"
     }
   ]

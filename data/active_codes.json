@@ -1,7 +1,17 @@
 {
-  "total_active": 71,
-  "last_updated": "2026-12-19 05:43:08 WIB",
+  "total_active": 72,
+  "last_updated": "2026-12-19 08:41:05 WIB",
   "codes": [
+    {
+      "game": "genshin",
+      "game_title": "Genshin Impact",
+      "code": "ULBBS93Q1I7R",
+      "server": "Global",
+      "rewards": "Mora x10000, Adventurer's Experience x10, Fine Enhancement Ore x5, Stir-Fried Fish Noodles x5, Jueyun Chili Chicken x5",
+      "discovery_date": "2026-12-18",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
     {
       "game": "genshin",
       "game_title": "Genshin Impact",
@@ -17,7 +27,7 @@
       "game_title": "Genshin Impact",
       "code": "AmongSnezhnaya",
       "server": "Global",
-      "rewards": "Mora x20000, Hero's Wit x3, Rimecurrant Ice Cream, Mint Jelly",
+      "rewards": "Mora x20000, Hero's Wit x3, Rimecurrant Ice Cream x1, Mint Jelly x1",
       "discovery_date": "2026-12-16",
       "expiry_date": "unknown",
       "status": "active"
