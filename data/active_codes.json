@@ -1,6 +1,6 @@
 {
-  "total_active": 72,
-  "last_updated": "2026-12-22 01:52:35 WIB",
+  "total_active": 68,
+  "last_updated": "2026-12-22 08:20:45 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -8,7 +8,7 @@
       "code": "ULBBS93Q1I7R",
       "server": "Global",
       "rewards": "Mora x10000, Adventurer's Experience x10, Fine Enhancement Ore x5, Stir-Fried Fish Noodles x5, Jueyun Chili Chicken x5",
-      "discovery_date": "2026-12-18",
+      "discovery_date": "2026-12-16",
       "expiry_date": "unknown",
       "status": "active"
     },
@@ -105,36 +105,6 @@
     {
       "game": "genshin",
       "game_title": "Genshin Impact",
-      "code": "THEWORLDSHELOVES",
-      "server": "Global",
-      "rewards": "Primogem x100, Mystic Enhancement Ore x10",
-      "discovery_date": "2026-12-04",
-      "expiry_date": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
-      "code": "CRYOARCHONAFS",
-      "server": "Global",
-      "rewards": "Primogem x100, Hero's Wit x5",
-      "discovery_date": "2026-12-04",
-      "expiry_date": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
-      "code": "THEHEADMAID",
-      "server": "Global",
-      "rewards": "Primogem x100, Mora x50000",
-      "discovery_date": "2026-12-04",
-      "expiry_date": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
       "code": "AZHGG7H2ZQZS",
       "server": "Global",
       "rewards": "Mora x10000, Adventurer's Experience x10, Fine Enhancement Ore x5, Stir-Fried Fish Noodles x5, Jueyun Chili Chicken x5",
@@ -179,16 +149,6 @@
       "server": "Global",
       "rewards": "Primogem x60, Adventurer's Experience x5",
       "discovery_date": "2026-10-23",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
-      "code": "2BJ64QRZ7RT8",
-      "server": "Global",
-      "rewards": "Primogem x60, Adventurer's Experience x5",
-      "discovery_date": "2026-07-31",
       "expiry_date": "unknown",
       "status": "active"
     },
