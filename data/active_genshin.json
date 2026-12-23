@@ -1,7 +1,7 @@
 {
   "game": "genshin",
-  "total": 16,
-  "last_updated": "2026-12-23 08:43:57 WIB",
+  "total": 13,
+  "last_updated": "2026-12-23 14:51:27 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -106,40 +106,10 @@
     {
       "game": "genshin",
       "game_title": "Genshin Impact",
-      "code": "AZHGG7H2ZQZS",
-      "server": "Global",
-      "rewards": "Mora x10000, Adventurer's Experience x10, Fine Enhancement Ore x5, Stir-Fried Fish Noodles x5, Jueyun Chili Chicken x5",
-      "discovery_date": "2026-11-25",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
-      "code": "POYMANSXF877",
-      "server": "Global",
-      "rewards": "Primogem x20, Geode of Replication x160",
-      "discovery_date": "2026-11-20",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
       "code": "QYJWFB784MFL",
       "server": "Global",
       "rewards": "Primogem x60, Adventurer's Experience x5",
       "discovery_date": "2026-11-08",
-      "expiry_date": "unknown",
-      "status": "active"
-    },
-    {
-      "game": "genshin",
-      "game_title": "Genshin Impact",
-      "code": "CDOF4X83H7X2",
-      "server": "Global",
-      "rewards": "Mora x10000, Adventurer's Experience x10, Fine Enhancement Ore x5, Stir-Fried Fish Noodles x5, Jueyun Chili Chicken x5",
-      "discovery_date": "2026-11-04",
       "expiry_date": "unknown",
       "status": "active"
     },
