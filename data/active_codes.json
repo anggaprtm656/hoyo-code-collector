@@ -1,6 +1,6 @@
 {
-  "total_active": 65,
-  "last_updated": "2026-12-24 03:54:20 WIB",
+  "total_active": 60,
+  "last_updated": "2026-12-24 08:23:22 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -439,56 +439,6 @@
       "server": "Global (NA/EU)",
       "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
       "discovery_date": "Nov 29, 26",
-      "expiry_date": "limited",
-      "status": "active"
-    },
-    {
-      "game": "hi3",
-      "game_title": "Honkai Impact 3rd",
-      "code": "SPECIALTREATS",
-      "server": "Global (NA/EU)",
-      "rewards": "Crystals x150",
-      "discovery_date": "Oct 31, 26",
-      "expiry_date": "limited",
-      "status": "active"
-    },
-    {
-      "game": "hi3",
-      "game_title": "Honkai Impact 3rd",
-      "code": "FLAVOR1",
-      "server": "Global (NA/EU)",
-      "rewards": "Asterite x200",
-      "discovery_date": "Oct 22, 26",
-      "expiry_date": "limited",
-      "status": "active"
-    },
-    {
-      "game": "hi3",
-      "game_title": "Honkai Impact 3rd",
-      "code": "FLAVOR2",
-      "server": "Global (NA/EU)",
-      "rewards": "HOHO Vacation Tickets x4",
-      "discovery_date": "Oct 22, 26",
-      "expiry_date": "limited",
-      "status": "active"
-    },
-    {
-      "game": "hi3",
-      "game_title": "Honkai Impact 3rd",
-      "code": "FLAVOR3",
-      "server": "Global (NA/EU)",
-      "rewards": "Coins x30,000",
-      "discovery_date": "Oct 22, 26",
-      "expiry_date": "limited",
-      "status": "active"
-    },
-    {
-      "game": "hi3",
-      "game_title": "Honkai Impact 3rd",
-      "code": "FLAVOR4",
-      "server": "Global (NA/EU)",
-      "rewards": "Stamina Potion x1",
-      "discovery_date": "Oct 22, 26",
       "expiry_date": "limited",
       "status": "active"
     },
