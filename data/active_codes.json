@@ -1,6 +1,6 @@
 {
-  "total_active": 60,
-  "last_updated": "2026-12-24 14:51:43 WIB",
+  "total_active": 61,
+  "last_updated": "2026-12-24 22:39:11 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -328,6 +328,16 @@
       "code": "WAK84U29VLYP",
       "server": "Global",
       "rewards": "Stellar Jade x100, Credit x50000",
+      "discovery_date": "",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "zzz",
+      "game_title": "Zenless Zone Zero",
+      "code": "sunbringerbangboo34",
+      "server": "Global",
+      "rewards": "Polychrome x50",
       "discovery_date": "",
       "expiry_date": "unknown",
       "status": "active"

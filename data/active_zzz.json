@@ -1,8 +1,18 @@
 {
   "game": "zzz",
-  "total": 7,
-  "last_updated": "2026-12-24 14:51:43 WIB",
+  "total": 8,
+  "last_updated": "2026-12-24 22:39:11 WIB",
   "codes": [
+    {
+      "game": "zzz",
+      "game_title": "Zenless Zone Zero",
+      "code": "sunbringerbangboo34",
+      "server": "Global",
+      "rewards": "Polychrome x50",
+      "discovery_date": "",
+      "expiry_date": "unknown",
+      "status": "active"
+    },
     {
       "game": "zzz",
       "game_title": "Zenless Zone Zero",
