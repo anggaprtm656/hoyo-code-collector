@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "total_recorded": 113,
-  "last_updated": "2026-12-25 15:04:26 WIB",
+  "total_recorded": 114,
+  "last_updated": "2026-12-25 22:40:06 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -1131,6 +1131,16 @@
       "rewards": "x20 Lucasprout x2 Green Sparkler",
       "discovery_date": "2026-12-24",
       "expiry_date": "unknown",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "QB6TGE3Q4R4V",
+      "server": "Global",
+      "rewards": "x40 Lucasprout",
+      "discovery_date": "2026-12-25",
+      "expiry_date": "2026-12-31",
       "status": "active"
     }
   ]

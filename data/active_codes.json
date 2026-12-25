@@ -1,6 +1,6 @@
 {
-  "total_active": 61,
-  "last_updated": "2026-12-25 15:04:26 WIB",
+  "total_active": 62,
+  "last_updated": "2026-12-25 22:40:06 WIB",
   "codes": [
     {
       "game": "genshin",
@@ -450,6 +450,16 @@
       "rewards": "Asterite x500, Stamina Potion x1, HOHO Vacation Tickets x4",
       "discovery_date": "Nov 29, 26",
       "expiry_date": "limited",
+      "status": "active"
+    },
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "QB6TGE3Q4R4V",
+      "server": "Global",
+      "rewards": "x40 Lucasprout",
+      "discovery_date": "2026-12-25",
+      "expiry_date": "2026-12-31",
       "status": "active"
     },
     {

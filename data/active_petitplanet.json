@@ -1,8 +1,18 @@
 {
   "game": "petitplanet",
-  "total": 16,
-  "last_updated": "2026-12-25 15:04:26 WIB",
+  "total": 17,
+  "last_updated": "2026-12-25 22:40:06 WIB",
   "codes": [
+    {
+      "game": "petitplanet",
+      "game_title": "Petit Planet",
+      "code": "QB6TGE3Q4R4V",
+      "server": "Global",
+      "rewards": "x40 Lucasprout",
+      "discovery_date": "2026-12-25",
+      "expiry_date": "2026-12-31",
+      "status": "active"
+    },
     {
       "game": "petitplanet",
       "game_title": "Petit Planet",
